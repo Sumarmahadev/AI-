@@ -1,0 +1,24 @@
+{
+  "name": "curalink",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CuraLink — AI Medical Research Assistant (MERN + open-source LLM).",
+  "scripts": {
+    "dev": "node -e \"console.log('Run in two terminals:'); console.log('  npm run dev:backend'); console.log('  npm run dev:frontend');\"",
+    "dev:backend": "npm run dev -w backend",
+    "dev:frontend": "npm run dev -w frontend",
+    "build": "npm run build -w backend && npm run build -w frontend",
+    "lint": "npm run lint -w backend && npm run lint -w frontend"
+  },
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
